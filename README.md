@@ -1,13 +1,26 @@
 # LightTube
 
-## Technologies used
+<p align="center">
+  <img src="https://www.rustacean.net/assets/rustacean-orig-noshadow.png" width="144" alt="Ferris the Rustacean">
+  <br>
+  <strong>Written in Rust</strong>
+</p>
 
-- <img src="https://rust-lang.org/static/images/rust-logo-blk.svg" width="20" height="20" alt=""> [Rust](https://rust-lang.org/) for the desktop app
-- <img src="https://www.gtk.org/assets/img/icons/favicon-32x32.png" width="20" height="20" alt=""> [GTK 4](https://www.gtk.org/) for the interface
-- <img src="https://avatars.githubusercontent.com/u/79589310?s=60&amp;v=4" width="20" height="20" alt=""> [yt-dlp](https://github.com/yt-dlp/yt-dlp) for YouTube search and stream resolution
-- <img src="https://mpv.io/images/mpv-logo-128-0baae5aa.png" width="20" height="20" alt=""> [mpv](https://mpv.io/) for video playback with hardware-accelerated GPU decoding
+Tested on Linux x64 and ARM64 (QEMU). Video playback uses mpv with hardware-accelerated GPU decoding. [Download binaries](https://github.com/Arcotix/lighttube/releases)
 
-Tested on Linux x64 and ARM64 (QEMU). [Download binaries](https://github.com/Arcotix/lighttube/releases)
+## Dependencies
+
+```sh
+# Arch Linux
+sudo pacman -S gtk4 mpv yt-dlp curl coreutils
+```
+
+```sh
+# Debian
+sudo apt install libgtk-4-1 mpv yt-dlp curl coreutils ca-certificates
+```
+
+On Debian, YouTube playback may require a newer yt-dlp with JavaScript support. [yt-dlp setup guide](https://github.com/yt-dlp/yt-dlp/wiki/EJS)
 
 ## Benchmarks
 
