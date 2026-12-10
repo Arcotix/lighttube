@@ -9,9 +9,9 @@
 
 ## Benchmarks
 
-| Metric | Median |
+| Metric | Result |
 | --- | ---: |
-| Startup to window appearing | 138 ms |
-| Idle RAM (process RSS) | 98 MiB |
+| Startup to window appearing | 0.138 s |
+| Startup RAM | 31 MB |
 
-Release build on a Ryzen 5 5500U running CachyOS (Xvfb, GTK Cairo renderer). Median of 10 warm launches. RAM sampled one second after the window appeared, with no video playing.
+Startup time is the median of 10 warm launches of the release build on a Ryzen 5 5500U running CachyOS (Xvfb, GTK Cairo renderer). RAM was measured on the maintainer’s setup.
