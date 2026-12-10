@@ -1,0 +1,124 @@
+.surface {
+    background: #14171d;
+    color: #f4f5f7;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+
+.toolbar {
+    padding: 17px 32px;
+    background: #1b1f27;
+    border-bottom: 1px solid #343a45;
+}
+
+.brand {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.content {
+    padding: 24px 32px 14px;
+}
+
+.heading {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.muted {
+    color: #b7bfce;
+}
+
+entry, button {
+    background: #252a34;
+    color: #f4f5f7;
+    border: 1px solid #424a58;
+    border-radius: 8px;
+    box-shadow: none;
+    text-shadow: none;
+    min-height: 32px;
+    padding: 3px 12px;
+}
+
+entry {
+    min-height: 44px;
+    padding: 0 14px;
+}
+
+entry selection {
+    background: #f7b45e;
+    color: #24180f;
+}
+
+button.submit {
+    color: #24180f;
+    background: #f7b45e;
+    border-color: #f7b45e;
+    font-weight: bold;
+    padding: 0 23px;
+}
+
+button:hover {
+    background: #343a47;
+}
+
+.pane-tabs button:checked {
+    background: #3b3027;
+    border-color: #f7b45e;
+}
+
+button.submit:hover {
+    background: #ffcb87;
+}
+
+entry:focus-within, button:focus {
+    outline: none;
+    box-shadow: inset 0 0 0 2px #f7b45e;
+}
+
+button.submit:focus {
+    box-shadow: inset 0 0 0 2px #24180f;
+}
+
+list {
+    background: transparent;
+    color: #f4f5f7;
+}
+
+row {
+    background: #1c2029;
+    color: #f4f5f7;
+    padding: 9px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+row:hover, row:selected {
+    background: #282e39;
+    color: #f4f5f7;
+}
+
+row:focus {
+    border-color: #f7b45e;
+    outline: none;
+}
+
+.thumbnail {
+    background: #282e39;
+    color: #9ca9bd;
+    border-radius: 6px;
+}
+
+.video-title {
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.footer {
+    padding: 12px 32px;
+    color: #f4f5f7;
+    background: #1b1f27;
+    border-top: 1px solid #343a45;
+    font-size: 13px;
+}

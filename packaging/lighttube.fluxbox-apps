@@ -1,0 +1,14 @@
+# BEGIN LightTube tiles
+[app] (name=^lighttube$)
+  [Deco] {NORMAL}
+  [Layer] {8}
+  [Dimensions] {49% 89%}
+  [Position] (TopLeft) {0 0}
+[end]
+[app] (name=^lighttube-player$)
+  [Deco] {NORMAL}
+  [Layer] {8}
+  [Dimensions] {49% 89%}
+  [Position] (TopRight) {0 0}
+[end]
+# END LightTube tiles
