@@ -6,8 +6,6 @@
   A front end for YT-DLP written in rust <img src="https://www.rustacean.net/assets/rustacean-orig-noshadow.png" width="18" alt="Ferris the Rustacean">, made to be a blazing fast and light on memory alternative to YouTube
 </p>
 
-Tested on Linux x64 and ARM64 (QEMU). Video playback uses mpv with hardware-accelerated GPU decoding. [Download binaries](https://github.com/Arcotix/lighttube/releases)
-
 ## Dependencies
 
 ```sh
