@@ -7,6 +7,8 @@
 - <img src="https://avatars.githubusercontent.com/u/79589310?s=60&amp;v=4" width="20" height="20" alt=""> [yt-dlp](https://github.com/yt-dlp/yt-dlp) for YouTube search and stream resolution
 - <img src="https://mpv.io/images/mpv-logo-128-0baae5aa.png" width="20" height="20" alt=""> [mpv](https://mpv.io/) for video playback with hardware-accelerated GPU decoding
 
+Tested on Linux x64 and ARM64 (QEMU). [Download binaries](https://github.com/Arcotix/lighttube/releases)
+
 ## Benchmarks
 
 | Metric | Result |
