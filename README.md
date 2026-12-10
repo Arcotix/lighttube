@@ -6,13 +6,7 @@
   A front end for YT-DLP written in Rust <img src="https://rust-lang.org/static/images/rust-logo-blk.svg" width="18" alt="Rust logo">, made to be a blazing fast and light on memory alternative to YouTube
 </p>
 
-## Preview
-
-![LightTube search results for FloatHeadPhysics, with video thumbnails and durations](docs/images/search.png)
-
-![LightTube watch history with sample videos from Veritasium and FloatHeadPhysics](docs/images/history.png)
-
-## Dependencies
+## 📦 Dependencies
 
 ```sh
 # Arch Linux
@@ -26,7 +20,7 @@ sudo apt install libgtk-4-1 mpv yt-dlp curl coreutils ca-certificates
 
 On Debian, YouTube playback may require a newer yt-dlp with JavaScript support. [yt-dlp setup guide](https://github.com/yt-dlp/yt-dlp/wiki/EJS)
 
-## Benchmarks
+## ⏱️ Benchmarks
 
 | Metric | Result |
 | --- | ---: |
@@ -34,3 +28,9 @@ On Debian, YouTube playback may require a newer yt-dlp with JavaScript support. 
 | Startup RAM | 31 MB |
 
 Startup time benchmarked on a Ryzen 5 5500U.
+
+## 🖼️ Gallery
+
+![LightTube search results for FloatHeadPhysics, with video thumbnails and durations](docs/images/search.png)
+
+![LightTube watch history with sample videos from Veritasium and FloatHeadPhysics](docs/images/history.png)
