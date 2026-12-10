@@ -3,7 +3,7 @@
 <p align="center">
   <img src="packaging/local.lighttube.App.svg" width="144" alt="LightTube logo">
   <br>
-  A front end for YT-DLP written in rust <img src="https://www.rustacean.net/assets/rustacean-orig-noshadow.png" width="18" alt="Ferris the Rustacean">, made to be a blazing fast and light on memory alternative to YouTube
+  A front end for YT-DLP written in Rust <img src="https://rust-lang.org/static/images/rust-logo-blk.svg" width="18" alt="Rust logo">, made to be a blazing fast and light on memory alternative to YouTube
 </p>
 
 ## Dependencies
