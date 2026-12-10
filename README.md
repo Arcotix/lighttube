@@ -6,6 +6,12 @@
   A front end for YT-DLP written in Rust <img src="https://rust-lang.org/static/images/rust-logo-blk.svg" width="18" alt="Rust logo">, made to be a blazing fast and light on memory alternative to YouTube
 </p>
 
+## Preview
+
+![LightTube search results for Rust programming, with video thumbnails and durations](docs/images/search.png)
+
+![LightTube watch history with sample entries](docs/images/history.png)
+
 ## Dependencies
 
 ```sh
