@@ -8,9 +8,9 @@
 
 ## Preview
 
-![LightTube search results for Rust programming, with video thumbnails and durations](docs/images/search.png)
+![LightTube search results for FloatHeadPhysics, with video thumbnails and durations](docs/images/search.png)
 
-![LightTube watch history with sample entries](docs/images/history.png)
+![LightTube watch history with sample videos from Veritasium and FloatHeadPhysics](docs/images/history.png)
 
 ## Dependencies
 
