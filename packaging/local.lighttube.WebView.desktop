@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=LightTube WebView
+Comment=Watch YouTube in an embedded WebKit browser
+Exec=lighttube-webview
+Icon=local.lighttube.WebView
+Terminal=false
+Categories=AudioVideo;Video;
+Keywords=YouTube;TV;Video;

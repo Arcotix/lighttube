@@ -1,9 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=LightTube
-Comment=Search and watch YouTube videos
-Exec=lighttube
-Icon=local.lighttube.App
-Terminal=false
-Categories=AudioVideo;Video;
-Keywords=YouTube;TV;Video;
